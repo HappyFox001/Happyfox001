@@ -1,31 +1,16 @@
-<img src="./image/hero.svg" width="100%" alt="fox — full-stack developer, shipping AI to 450K+ users, 4× hackathon winner" />
-
-<br/>
-
-<img src="./image/stats.svg" width="100%" alt="GitHub grade card" />
-
-<br/>
-
-<img src="./image/production.svg" width="100%" alt="Narratium in production: 452.4K active users in 28 days" />
-
-
-<br/>
-
-<p>
-  <a href="https://github.com/HappyFox001/AI-Chat"><img src="./image/repo-AI-Chat.svg" width="49%" alt="AI-Chat" /></a>
-  <a href="https://github.com/HappyFox001/Noema"><img src="./image/repo-Noema.svg" width="49%" alt="Noema" /></a>
-</p>
-
-<img src="./image/awards.svg" width="100%" alt="Hackathon awards" />
-
-<br/><br/>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,tailwind,nodejs,python,pytorch,rust,swift,docker,linux&theme=dark&perline=12" alt="Tech stack" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;Hackathon+Winner" alt="Typing SVG" />
 </p>
 
-<br/>
+---
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
+| MY ACHIEVEMENTS |
+| :-------------- |
 
-<img src="./image/snake.svg" width="100%" alt="Contribution snake" />
+![My Achievements](./image/achievement.svg)
+
+---
+
+| What I Built  |
+| :-------------- |
+[AI-Chat: An Open Source AI Chat Project](https://github.com/aichat-momo/AI-Chat) (Discontinued)<br>[HackerNote: An iOS Note-Taking App](https://apps.apple.com/app/hackernote)
