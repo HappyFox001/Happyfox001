@@ -17,23 +17,23 @@
   <g transform="translate(100 92)">
     <circle r="46" fill="none" class="track" stroke-width="7"/>
     <circle r="46" fill="none" class="ring" stroke-width="7" stroke-linecap="round"
-      stroke-dasharray="226.8 289.0" transform="rotate(-90)"/>
+      stroke-dasharray="226.6 289.0" transform="rotate(-90)"/>
     <text class="grade" text-anchor="middle" dominant-baseline="central" y="1">A</text>
     <text class="cap" text-anchor="middle" y="76">top 22% · github grade</text>
   </g>
   <line class="rule" x1="200" y1="28" x2="200" y2="172"/>
   <g>
     <text x="236" y="70" class="lbl">TOTAL STARS</text>
-    <text x="236" y="96" class="num">993</text>
+    <text x="236" y="96" class="num">992</text>
     <text x="436" y="70" class="lbl">FORKS</text>
     <text x="436" y="96" class="num">151</text>
     <text x="636" y="70" class="lbl">CONTRIBUTIONS · 12 MO</text>
-    <text x="636" y="96" class="num">789</text>
+    <text x="636" y="96" class="num">790</text>
     <text x="236" y="136" class="lbl">PULL REQUESTS</text>
-    <text x="236" y="162" class="num">332</text>
+    <text x="236" y="162" class="num">318</text>
     <text x="436" y="136" class="lbl">COMMITS · 12 MO</text>
-    <text x="436" y="162" class="num">524</text>
+    <text x="436" y="162" class="num">525</text>
     <text x="636" y="136" class="lbl">CONTRIBUTED TO</text>
-    <text x="636" y="162" class="num">19</text>
+    <text x="636" y="162" class="num">12</text>
   </g>
 </svg>
