@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" role="img" aria-label="Narratium in production: 452.4K active users, 414.6K new users, 11m 45s average engagement, 14.2M events (Google Analytics, May 7 – Jun 3)">
+  <defs>
+    <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c4b5fd"/><stop offset=".55" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <filter id="pglow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="ph1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0891b2" stop-opacity=".5"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ph2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7c3aed" stop-opacity=".45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <pattern id="pdots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#334155" opacity=".5"/></pattern>
+    <clipPath id="pframe"><rect width="840" height="240" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+    .pulse{transform-origin:200px 140px;animation:pulse 3.2s ease-out infinite}
+    .pulse.d2{animation-delay:1.6s}
+    @keyframes pulse{0%{transform:scale(.4);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+  </style>
+  <g clip-path="url(#pframe)">
+    <rect width="840" height="240" fill="#070a13"/>
+    <rect width="840" height="240" fill="url(#pdots)"/>
+    <circle cx="200" cy="140" r="220" fill="url(#ph1)"/>
+    <circle cx="700" cy="40" r="200" fill="url(#ph2)"/>
+    <circle class="pulse" cx="200" cy="140" r="90" fill="none" stroke="#22d3ee" stroke-opacity=".3"/>
+    <circle class="pulse d2" cx="200" cy="140" r="90" fill="none" stroke="#a78bfa" stroke-opacity=".3"/>
+
+    <text class="mono" x="40" y="44" font-size="11" letter-spacing=".14em" fill="#22d3ee">// IN PRODUCTION</text>
+    <text class="sans" x="40" y="74" font-size="22" font-weight="700" fill="#f1f5f9">Narratium<tspan dx="12" font-size="14" font-weight="400" fill="#64748b">commercial product built on AI-Chat</tspan></text>
+    <text class="sans" x="36" y="166" font-size="76" font-weight="800" letter-spacing="-3" fill="url(#pg)" filter="url(#pglow)">452.4K</text>
+    <text class="mono" x="40" y="200" font-size="12" letter-spacing=".12em" fill="#94a3b8">ACTIVE USERS · 28 DAYS</text>
+
+    <g class="sans">
+      <g transform="translate(476 34)">
+        <rect width="324" height="52" rx="12" fill="#0b1120" fill-opacity=".85" stroke="#1e293b"/>
+        <text class="mono" x="18" y="31" font-size="11" letter-spacing=".1em" fill="#64748b">NEW USERS</text>
+        <text x="306" y="34" text-anchor="end" font-size="22" font-weight="700" fill="#f1f5f9">414.6K</text>
+      </g>
+      <g transform="translate(476 94)">
+        <rect width="324" height="52" rx="12" fill="#0b1120" fill-opacity=".85" stroke="#1e293b"/>
+        <text class="mono" x="18" y="31" font-size="11" letter-spacing=".1em" fill="#64748b">AVG ENGAGEMENT</text>
+        <text x="306" y="34" text-anchor="end" font-size="22" font-weight="700" fill="#f1f5f9">11m 45s</text>
+      </g>
+      <g transform="translate(476 154)">
+        <rect width="324" height="52" rx="12" fill="#0b1120" fill-opacity=".85" stroke="#1e293b"/>
+        <text class="mono" x="18" y="31" font-size="11" letter-spacing=".1em" fill="#64748b">EVENTS</text>
+        <text x="306" y="34" text-anchor="end" font-size="22" font-weight="700" fill="#f1f5f9">14.2M</text>
+      </g>
+    </g>
+    <text class="mono" x="800" y="226" text-anchor="end" font-size="10" fill="#475569">source: Google Analytics · May 7 – Jun 3</text>
+  </g>
+  <rect x=".5" y=".5" width="839" height="239" rx="18" fill="none" stroke="#1e293b"/>
+</svg>

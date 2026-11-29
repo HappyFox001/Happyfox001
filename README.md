@@ -1,26 +1,35 @@
-<img src="./image/header.svg" width="100%" alt="fox — full-stack developer building AI products" />
+<img src="./image/hero.svg" width="100%" alt="fox — full-stack developer, shipping AI to 450K+ users, 4× hackathon winner" />
 
 <br/>
 
 <img src="./image/stats.svg" width="100%" alt="GitHub grade card" />
 
-### Shipped
+<br/>
 
-| Project | What it is | |
-| :-- | :-- | :-- |
-| **[AI-Chat](https://github.com/HappyFox001/AI-Chat)** | Open-source platform for AI storytelling, worldbuilding and roleplay | ![](https://img.shields.io/github/stars/HappyFox001/AI-Chat?style=flat-square&label=%E2%98%85&color=1f2328) |
-| **[Noema](https://github.com/HappyFox001/Noema)** | Voice-first desktop AI companion with memory, emotion, tools and plugins | ![](https://img.shields.io/github/stars/HappyFox001/Noema?style=flat-square&label=%E2%98%85&color=1f2328) |
-| **[HackerNote](https://apps.apple.com/app/hackernote)** | iOS note-taking app, live on the App Store | ![](https://img.shields.io/badge/iOS-App_Store-1f2328?style=flat-square) |
+<img src="./image/production.svg" width="100%" alt="Narratium in production: 452.4K active users in 28 days" />
 
-### In production
-
-**Narratium** — the commercial product built on AI-Chat, taken from development to launch and operations. **450K+ monthly active users.**
-
+<details>
+<summary><sub>Google Analytics screenshot</sub></summary>
 <img src="./image/users.png" width="100%" alt="Google Analytics: 452.4K active users, 414.6K new users, 11m 45s avg engagement, 14.2M events" />
-<sub>Google Analytics · May 7 – Jun 3</sub>
+</details>
 
-### Hackathons
+<br/>
 
-<img src="./image/awards.svg" width="100%" alt="Polkadot 2024 Dapp Track Winner · Aptos 2025 Best Creativity · Agentic Ethereum Excellent Project · Base Hacker House 2025" />
+<p>
+  <a href="https://github.com/HappyFox001/AI-Chat"><img src="./image/repo-AI-Chat.svg" width="49%" alt="AI-Chat" /></a>
+  <a href="https://github.com/HappyFox001/Noema"><img src="./image/repo-Noema.svg" width="49%" alt="Noema" /></a>
+</p>
 
-<sub>Grade card is generated daily by <a href="./scripts/gen-stats.mjs">scripts/gen-stats.mjs</a>, using the same scoring model as github-readme-stats.</sub>
+<img src="./image/awards.svg" width="100%" alt="Hackathon awards" />
+
+<br/><br/>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,tailwind,nodejs,python,pytorch,rust,swift,docker,linux&theme=dark&perline=12" alt="Tech stack" />
+</p>
+
+<br/>
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
+
+<img src="./image/snake.svg" width="100%" alt="Contribution snake" />
